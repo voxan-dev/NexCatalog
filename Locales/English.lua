@@ -1,5 +1,5 @@
 -- Texte (English); werden über Catalog:RegisterStrings abgelegt und von Catalog:ApplyLanguage geladen.
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 
 Catalog:RegisterStrings("enUS", {
   ["lock"] = "Lock window",
@@ -31,4 +31,4 @@ Catalog:RegisterStrings("enUS", {
 })
 
 -- Standardsprache bei GeminiLocale anmelden (legt die Tabelle an; Inhalt füllt ApplyLanguage)
-Apollo.GetPackage("Gemini:Locale-1.0").tPackage:NewLocale("Catalog", "enUS", true)
+Apollo.GetPackage("Gemini:Locale-1.0").tPackage:NewLocale("NexCatalog", "enUS", true)

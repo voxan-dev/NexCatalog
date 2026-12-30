@@ -1,4 +1,4 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 local Database = Catalog:GetModule("Database")
 
 -- [Adventure] Bay of Betrayal (generated from Jabbithole dump)

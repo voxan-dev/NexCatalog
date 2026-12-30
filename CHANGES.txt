@@ -1,3 +1,7 @@
+1.3.3 (API 16)
+- Addon-Name in toc.xml und Ordner heissen jetzt "NexCatalog" (vorher "Catalog"); interne Namen und die Pfade in CatalogImages.xml angepasst
+- Beim Umstieg den alten Ordner Addons\Catalog loeschen. Einstellungen und Wunschliste liegen in Dateien mit dem alten Namen (AddonSaveData, Catalog_*.xml) und muessen bei beendetem Spiel in NexCatalog_*.xml umbenannt werden
+
 1.3.2 (API 16)
 - Sprachoption in den Einstellungen: Auto (Spielclient) / Deutsch / English / Francais; wird im Account gespeichert, die Fenster werden sofort neu aufgebaut
 - Spracherkennung robuster (Konsolenvariable locale.languageId, sonst Text von "Abbrechen")

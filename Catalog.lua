@@ -1,9 +1,9 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:NewAddon("Catalog", true)
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:NewAddon("NexCatalog", true)
 
 Catalog.Version = {
   ["Major"] = 1,
   ["Minor"] = 3,
-  ["Build"] = 2
+  ["Build"] = 3
 }
 
 Catalog.Defaults = {
@@ -138,7 +138,7 @@ end
 
 -- Füllt die GeminiLocale-Tabelle neu: erst Englisch (Rückfall), dann die aktive Sprache
 function Catalog:ApplyLanguage()
-  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("Catalog", true)
+  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("NexCatalog", true)
   if L == nil then
     return
   end

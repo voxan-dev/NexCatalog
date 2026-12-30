@@ -1,4 +1,4 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 local Settings = Catalog:NewModule("Settings")
 
 function Settings:OnInitialize()
@@ -37,14 +37,14 @@ end
 
 function Settings:Localize()
   local GeminiLocale = Apollo.GetPackage("Gemini:Locale-1.0").tPackage
-  local L = GeminiLocale:GetLocale("Catalog", true)
+  local L = GeminiLocale:GetLocale("NexCatalog", true)
   GeminiLocale:TranslateWindow(L, self.Window)
   self:UpdateLanguageButton()
 end
 
 -- Beschriftung des Sprachknopfs: "Sprache: Auto (Deutsch)" / "Sprache: English"
 function Settings:UpdateLanguageButton()
-  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("Catalog", true)
+  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("NexCatalog", true)
   local button = self.Window:FindChild("LanguageButton")
   local setting = Catalog.Options.Account.Language
   local name = Catalog.LanguageNames[setting]
