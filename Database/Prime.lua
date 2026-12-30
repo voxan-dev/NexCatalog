@@ -1,4 +1,4 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 local Database = Catalog:GetModule("Database")
 
 -- Prime items exist in the client only as templates (item level 5); the server sets the real item level

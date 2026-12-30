@@ -1,5 +1,5 @@
 -- Texte (French); werden über Catalog:RegisterStrings abgelegt und von Catalog:ApplyLanguage geladen.
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 
 Catalog:RegisterStrings("frFR", {
   ["lock"] = "Verrouiller la fenêtre",

@@ -14,12 +14,15 @@ Basé sur l'addon **Catalog** de Zhevron (Thomas Lokshall, 2014, API 9).
 
 ## Installation
 
-1. Téléchargez `Catalog-<version>.zip` depuis les [releases](https://github.com/voxan-dev/NexCatalog/releases).
-2. Décompressez-le dans `%APPDATA%\NCSOFT\WildStar\Addons\`, de sorte qu'un dossier `Catalog` contienne `toc.xml`.
+1. Téléchargez `NexCatalog-<version>.zip` depuis les [releases](https://github.com/voxan-dev/NexCatalog/releases).
+2. Décompressez-le dans `%APPDATA%\NCSOFT\WildStar\Addons\`, de sorte qu'un dossier `NexCatalog` contienne `toc.xml`.
 3. En jeu, tapez `/reloadui` ou reconnectez-vous.
 
-Installation directe depuis le dépôt : copiez son contenu dans `Addons\Catalog`
-(le dossier doit s'appeler `Catalog`). Le jeu n'a pas besoin de `tools/` ni des fichiers Git.
+Mise à jour depuis la 1.3.2 ou antérieure : supprimez l'ancien dossier `Catalog`. Pour garder les réglages et la liste de souhaits,
+fermez le jeu et renommez les fichiers `Catalog_*.xml` sous `%APPDATA%\NCSOFT\WildStar\AddonSaveData\` en `NexCatalog_*.xml`.
+
+Installation directe depuis le dépôt : copiez son contenu dans `Addons\NexCatalog`
+(le dossier doit s'appeler `NexCatalog`). Le jeu n'a pas besoin de `tools/` ni des fichiers Git.
 
 ## Utilisation
 

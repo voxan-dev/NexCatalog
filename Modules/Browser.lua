@@ -1,4 +1,4 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 local Browser = Catalog:NewModule("Browser")
 
 Browser.ItemColor = {
@@ -33,7 +33,7 @@ Browser.Tabs = {
 Browser.ListEntryHeight = 36
 
 local function GetL()
-  return Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("Catalog", true)
+  return Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("NexCatalog", true)
 end
 
 local function Localized(names)

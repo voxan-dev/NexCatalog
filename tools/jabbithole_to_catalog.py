@@ -138,7 +138,7 @@ def main(ext, catalog):
                     bosses.append((label, sorted(g for g, l in ids if l == lvl)))
             else:
                 bosses.append((bname, sorted(g for g, _ in ids)))
-        out = ['local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")',
+        out = ['local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")',
                'local Database = Catalog:GetModule("Database")', "",
                f'-- [{inst["type"].capitalize()}] {inst["name"]} (generated from Jabbithole dump)',
                f'Database.tEntries[{lua_str(inst["key"])}] = {{']

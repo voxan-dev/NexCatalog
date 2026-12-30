@@ -1,4 +1,4 @@
-local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("Catalog")
+local Catalog = Apollo.GetPackage("Gemini:Addon-1.1").tPackage:GetAddon("NexCatalog")
 local Wishlist = Catalog:NewModule("Wishlist")
 
 Wishlist.RecentAlerts = {}
@@ -45,7 +45,7 @@ end
 
 function Wishlist:Localize()
   local GeminiLocale = Apollo.GetPackage("Gemini:Locale-1.0").tPackage
-  local L = GeminiLocale:GetLocale("Catalog", true)
+  local L = GeminiLocale:GetLocale("NexCatalog", true)
   GeminiLocale:TranslateWindow(L, self.Window)
 end
 
@@ -63,7 +63,7 @@ end
 function Wishlist:BuildItemList()
   local Browser = Catalog:GetModule("Browser")
   local Utility = Catalog:GetModule("Utility")
-  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("Catalog", true)
+  local L = Apollo.GetPackage("Gemini:Locale-1.0").tPackage:GetLocale("NexCatalog", true)
   local list = self.Window:FindChild("ItemList")
   list:DestroyChildren()
   for _, i in pairs(Catalog.Options.Character.Wishlist) do
@@ -137,7 +137,7 @@ end
 function Wishlist:OnItemLooted(item, count)
   local Browser = Catalog:GetModule("Browser")
   local GeminiLocale = Apollo.GetPackage("Gemini:Locale-1.0").tPackage
-  local L = GeminiLocale:GetLocale("Catalog", true)
+  local L = GeminiLocale:GetLocale("NexCatalog", true)
   if item ~= nil and (count or 0) > 0 and self.AlertForm == nil then
     local id = item:GetItemId()
     local found = nil
